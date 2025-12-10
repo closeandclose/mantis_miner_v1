@@ -1,0 +1,22 @@
+bittensor
+torch==2.9.1
+requests
+aiohttp
+timelock
+python-dotenv==1.1.1
+boto3 
+numpy
+scikit-learn
+scipy
+matplotlib
+pandas
+seaborn
+joblib
+aiobotocore
+shap
+yfinance
+pandas-datareader
+tqdm
+xgboost
+cryptography
+# pm2 (installed globally via npm)
